@@ -32,8 +32,9 @@ Sumber pengetahuan dari skill + riwayat submission. Perbarui tiap kali menang/ka
   ada di profil make.fun, bukan di memory.
 
 ## Kelemahan pipeline lama (ditemukan saat inventaris 27 Nov)
-- **18 dari 23 entry lokal tidak tercatat `done`** — pipeline lama bocor state.
-  Folder entry dibuat tapi tak pernah masuk `done.txt`/receipt.
+- **10 dari 23 entry lokal tidak tercatat `done`** — pipeline lama bocor state.
+  Folder entry dibuat tapi tak pernah masuk `done.txt`/receipt (detail di
+  `bounties/RECONCILIATION.md`).
 - Tidak ada registrasi cron aktif di host untuk script mkf, padahal komentar script
   menyebut "cron every 15m" — pipeline otomatis mungkin tidak jalan.
 - Tidak ada status per-submission lokal (submitted/graded/rejected) → sulit belajar

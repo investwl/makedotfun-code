@@ -51,5 +51,6 @@ docs/        catatan proses & keputusan
 - Manifest `.makefun` adalah **direktori** berisi `owner.json` (field `wallet`), bukan file.
 - Sumber reject historis = 3 gate server: `thinking_revised`, `run_completes`,
   `thinking_in_window` (lihat `workflow/COMMANDS.md` & `docs/GOTCHAS.md`).
-- 18 dari 23 entry lokal lama **tidak tercatat `done`** — pipeline lama bocor state;
-  repo ini memperbaikinya lewat `bounties/registry.json` + receipt per-bounty.
+- 10 dari 23 entry lokal lama **tidak tercatat `done`** (6 tak berjejak + 4 masih di
+  queue) — pipeline lama bocor state; lihat `bounties/RECONCILIATION.md`. Repo ini
+  memperbaikinya lewat receipt per-bounty (langkah 6) + `bounties/registry.json`.
