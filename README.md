@@ -43,3 +43,13 @@ docs/        catatan proses & keputusan
 - Kebanyakan reject dulu bukan karena kualitas konten, tapi **pelanggaran proses**
   (window submit, exit code, revisi). Karena itu gerbang Verifikasi itu wajib.
 - Receipt HTTP `202` = **intake**, bukan berarti valid — cek status nyata setelahnya.
+
+## Fakta teknis penting (dari inventaris 27 Nov)
+
+- Entry make.dot.fun **Python, tidak membaca stdin** — menulis `output/entry.txt` +
+  `print`, memilih dari `CANDIDATES` via `score()` internal. Wajib **exit 0**.
+- Manifest `.makefun` adalah **direktori** berisi `owner.json` (field `wallet`), bukan file.
+- Sumber reject historis = 3 gate server: `thinking_revised`, `run_completes`,
+  `thinking_in_window` (lihat `workflow/COMMANDS.md` & `docs/GOTCHAS.md`).
+- 18 dari 23 entry lokal lama **tidak tercatat `done`** — pipeline lama bocor state;
+  repo ini memperbaikinya lewat `bounties/registry.json` + receipt per-bounty.

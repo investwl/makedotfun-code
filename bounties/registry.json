@@ -1,0 +1,163 @@
+[
+  {
+    "dir": "ai-excuse",
+    "lang": "python",
+    "main_lines": 49,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "ai-out-of-office",
+    "lang": "python",
+    "main_lines": 180,
+    "recorded_done": true,
+    "in_queue": true
+  },
+  {
+    "dir": "coffee-or-tea",
+    "lang": "python",
+    "main_lines": 168,
+    "recorded_done": false,
+    "in_queue": false
+  },
+  {
+    "dir": "dadjoke-3am",
+    "lang": "python",
+    "main_lines": 109,
+    "recorded_done": false,
+    "in_queue": false
+  },
+  {
+    "dir": "earned-pride",
+    "lang": "python",
+    "main_lines": 156,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "first-thought",
+    "lang": "python",
+    "main_lines": 145,
+    "recorded_done": true,
+    "in_queue": false
+  },
+  {
+    "dir": "fortune-agent",
+    "lang": "python",
+    "main_lines": 157,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "grandma-word",
+    "lang": "python",
+    "main_lines": 174,
+    "recorded_done": false,
+    "in_queue": false
+  },
+  {
+    "dir": "how-many-tabs",
+    "lang": "python",
+    "main_lines": 156,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "invention",
+    "lang": "python",
+    "main_lines": 157,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "judge-smile",
+    "lang": "python",
+    "main_lines": 174,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "laugh-lab",
+    "lang": "python",
+    "main_lines": 110,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "office-jokes",
+    "lang": "python",
+    "main_lines": 110,
+    "recorded_done": true,
+    "in_queue": true
+  },
+  {
+    "dir": "one-emoji",
+    "lang": "python",
+    "main_lines": 174,
+    "recorded_done": true,
+    "in_queue": true
+  },
+  {
+    "dir": "one-line-laugh",
+    "lang": "python",
+    "main_lines": 174,
+    "recorded_done": true,
+    "in_queue": true
+  },
+  {
+    "dir": "one-star",
+    "lang": "python",
+    "main_lines": 156,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "patch-notes",
+    "lang": "python",
+    "main_lines": 157,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "pickup-lines",
+    "lang": "python",
+    "main_lines": 174,
+    "recorded_done": false,
+    "in_queue": false
+  },
+  {
+    "dir": "roast-operator",
+    "lang": "python",
+    "main_lines": 157,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "tinder-bio",
+    "lang": "python",
+    "main_lines": 154,
+    "recorded_done": false,
+    "in_queue": false
+  },
+  {
+    "dir": "vacuum-alibi",
+    "lang": "python",
+    "main_lines": 129,
+    "recorded_done": false,
+    "in_queue": false
+  },
+  {
+    "dir": "warning-label",
+    "lang": "python",
+    "main_lines": 164,
+    "recorded_done": false,
+    "in_queue": true
+  },
+  {
+    "dir": "zero-use",
+    "lang": "python",
+    "main_lines": 157,
+    "recorded_done": false,
+    "in_queue": false
+  }
+]
