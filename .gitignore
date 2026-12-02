@@ -1,0 +1,16 @@
+# secrets & env
+.env
+*.env
+credentials*
+*keypair*
+*.key
+wallet*.json
+# generated results / outputs
+**/output/
+**/outputs/
+*.log
+# python/venv
+__pycache__/
+*.pyc
+.venv/
+venv/
